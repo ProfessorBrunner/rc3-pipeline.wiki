@@ -12,3 +12,6 @@ You should see this:
 - Edit your .bashrc to add the montage file installation bin/ folder inside your $PATH variable:
 For example:    
 `    PATH=$PATH:/u/dorislee/Programs/Montage_v3.3/bin`
+#
+Installing pip 
+ wget https://raw.github.com/pypa/virtualenv/master/virtualenv.py
