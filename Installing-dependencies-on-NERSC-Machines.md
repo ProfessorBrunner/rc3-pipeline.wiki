@@ -2,6 +2,9 @@ Some of the packages in the Astromatic suite (SExtractor, STIFF) is already inst
 On Edison:
 
 `source /project/projectdirs/cmb/modules/hpcports_NERSC.sh`
+
 `hpcports cmb`
+
 `hpcports shared_gnu`
+
 `module load astromatic-hpcp`
