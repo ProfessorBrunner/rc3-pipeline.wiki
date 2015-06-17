@@ -6,3 +6,5 @@ On Edison:
 `hpcports shared_gnu`
 
 `module load astromatic-hpcp`
+
+So additionally, we need Montage and Montage-wrapper
