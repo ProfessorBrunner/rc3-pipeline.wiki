@@ -45,3 +45,4 @@ import astropy
 import montage_wrapper as montage
 import astroquery
 ```
+Now everything should be ready for running ``bulk_run.py``
