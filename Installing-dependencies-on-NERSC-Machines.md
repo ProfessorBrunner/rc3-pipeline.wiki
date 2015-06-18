@@ -28,11 +28,11 @@ Print the file path using the ``pwd`` command, then add the address to your .bas
 Now we need to install Astropy and [Montage wrapper](http://www.astropy.org/montage-wrapper/): 
 
 Pip is kind of weird on NERSC. First we need to run a script which is inside 
-``mk_pip_cabundle.sh``
+```
+mk_pip_cabundle.sh
 Then any package could be installed by using the flags
-``pip --cert $HOME/.pip/cabundle install --user astropy``
-``pip --cert $HOME/.pip/cabundle install --upgrade --user montage-wrapper``
-
+pip --cert $HOME/.pip/cabundle install --user astropy
+pip --cert $HOME/.pip/cabundle install --upgrade --user montage-wrapper
 ```
 dorislee@edison04:~> python
 Python 2.7.9 (default, Jan  8 2015, 22:29:31) 
