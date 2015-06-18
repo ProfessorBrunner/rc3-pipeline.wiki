@@ -14,3 +14,10 @@ So additionally, we need Montage and Montage-wrapper
 ``gunzip Montage_v3.3.tar.gz``
 
 ``tar -xf Montage_v3.3.tar``
+
+``cd Montage_v3.3``
+
+``make``
+
+Print the file path using the ``pwd`` command, then add the address to your .bashrc.ext file (which should be in your $HOME directory): 
+``PATH=$PATH:/global/scratch2/sd/dorislee/Montage_v3.3/bin``
