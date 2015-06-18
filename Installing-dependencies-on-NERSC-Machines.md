@@ -34,6 +34,8 @@ Then any package could be installed by using the flags
 pip --cert $HOME/.pip/cabundle install --user astropy
 pip --cert $HOME/.pip/cabundle install --upgrade --user montage-wrapper
 ```
+To test that this is actually working: 
+```
 dorislee@edison04:~> python
 Python 2.7.9 (default, Jan  8 2015, 22:29:31) 
 [GCC 4.9.1 20140716 (Cray Inc.)] on linux2
