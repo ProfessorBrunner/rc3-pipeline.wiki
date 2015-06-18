@@ -30,6 +30,9 @@ Now we need to install Astropy and [Montage wrapper](http://www.astropy.org/mont
 Pip is kind of weird on NERSC. First we need to run a script which is inside 
 ```
 mk_pip_cabundle.sh
+```
+If this file is not found append this to the PATH variable: ``PATH=$PATH:/usr/common/usg/bin``
+```
 Then any package could be installed by using the flags
 pip --cert $HOME/.pip/cabundle install --user astropy
 pip --cert $HOME/.pip/cabundle install --user montage-wrapper
