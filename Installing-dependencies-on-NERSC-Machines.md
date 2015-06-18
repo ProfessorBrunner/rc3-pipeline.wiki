@@ -32,7 +32,8 @@ Pip is kind of weird on NERSC. First we need to run a script which is inside
 mk_pip_cabundle.sh
 Then any package could be installed by using the flags
 pip --cert $HOME/.pip/cabundle install --user astropy
-pip --cert $HOME/.pip/cabundle install --upgrade --user montage-wrapper
+pip --cert $HOME/.pip/cabundle install --user montage-wrapper
+pip --cert $HOME/.pip/cabundle install --user astroquery
 ```
 To test that this is actually working: 
 ```
@@ -42,4 +43,5 @@ Python 2.7.9 (default, Jan  8 2015, 22:29:31)
 Type "help", "copyright", "credits" or "license" for more information.
 import astropy
 import montage_wrapper as montage
+import astroquery
 ```
