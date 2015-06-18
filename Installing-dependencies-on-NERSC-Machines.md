@@ -38,6 +38,6 @@ dorislee@edison04:~> python
 Python 2.7.9 (default, Jan  8 2015, 22:29:31) 
 [GCC 4.9.1 20140716 (Cray Inc.)] on linux2
 Type "help", "copyright", "credits" or "license" for more information.
->>import astropy
->>import montage_wrapper as montage
+import astropy
+import montage_wrapper as montage
 ```
