@@ -8,3 +8,9 @@ On Edison:
 `module load astromatic-hpcp`
 
 So additionally, we need Montage and Montage-wrapper
+
+``wget http://montage.ipac.caltech.edu/download/Montage_v3.3.tar.gz``
+
+``gunzip Montage_v3.3.tar.gz``
+
+``tar -xf Montage_v3.3.tar``
