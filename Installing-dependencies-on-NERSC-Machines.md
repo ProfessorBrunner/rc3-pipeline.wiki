@@ -49,3 +49,22 @@ import montage_wrapper as montage
 import astroquery
 ```
 Now everything should be ready for running ``bulk_run.py``
+
+Building with MPI
+
+To compile with MPI, we need to first ask for a node in the interactive queue: 
+``qsub -I -l mppwidth=24'``
+Then we need to load in the GNU compilers and necesaary modules: 
+
+module load openmpi-serial
+Now you should be able to find the command ``mpicc`` : 
+```
+> mpicc
+gcc: fatal error: no input files
+compilation terminated.
+```
+Inside the Makefile add in the line: 
+```
+mpicc = mpicc
+```
+The montage-wrapper should be updated 
