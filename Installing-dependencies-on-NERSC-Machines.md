@@ -25,6 +25,10 @@ make
 Print the file path using the ``pwd`` command, then add the address to your .bashrc.ext file (which should be in your $HOME directory): 
 ``PATH=$PATH:/global/scratch2/sd/dorislee/Montage_v3.3/bin``
 
+Loading in the python module gives us the basics scientific Python stuff (Numpy..etc): 
+
+``module load python``
+
 Now we need to install Astropy and [Montage wrapper](http://www.astropy.org/montage-wrapper/): 
 
 Pip is kind of weird on NERSC. First we need to run a script which is inside 
