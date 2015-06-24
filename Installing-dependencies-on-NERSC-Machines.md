@@ -60,7 +60,8 @@ To compile with MPI, we need to first ask for a node in the interactive queue:
 ``qsub -I -l mppwidth=24'``
 Then we need to load in the GNU compilers and necesaary modules: 
 
-module load openmpi-serial
+``module load openmpi-serial``
+
 Now you should be able to find the command ``mpicc`` : 
 ```
 > mpicc
